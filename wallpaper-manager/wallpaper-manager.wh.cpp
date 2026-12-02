@@ -73,25 +73,23 @@ use **automatic AI subject cutouts** (or edit/upload your own), and play
 
 ### Picker styles
 
-| | |
-|---|---|
-| **Strip**<br>![Strip](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/01_strip.png) | **Fan**<br>![Fan](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/02_fan.png) |
-| **Slant**<br>![Slant](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/03_slant.png) | **Cards**<br>![Cards](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/04_cards.png) |
-| **Coverflow**<br>![Coverflow](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/05_coverflow.png) | **Deck**<br>![Deck](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/06_deck.png) |
-| **Flow**<br>![Flow](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/07_flow.png) | **Liquid**<br>![Liquid](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/08_liquid.png) |
-| **Hexagons**<br>![Hexagons](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/09_hexagons.png) | **Spiral**<br>![Spiral](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/10_spiral.png) |
-| **Fisheye grid**<br>![Fisheye](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/11_fisheye.png) | **Tunnel**<br>![Tunnel](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/12_tunnel.png) |
+| | | |
+|---|---|---|
+| **Strip** ![Strip](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/01_strip.png) | **Fan** ![Fan](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/02_fan.png) | **Slant** ![Slant](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/03_slant.png) |
+| **Cards** ![Cards](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/04_cards.png) | **Coverflow** ![Coverflow](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/05_coverflow.png) | **Deck** ![Deck](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/06_deck.png) |
+| **Flow** ![Flow](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/07_flow.png) | **Liquid** ![Liquid](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/08_liquid.png) | **Hexagons** ![Hexagons](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/09_hexagons.png) |
+| **Spiral** ![Spiral](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/10_spiral.png) | **Fisheye grid** ![Fisheye](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/11_fisheye.png) | **Tunnel** ![Tunnel](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/styles/12_tunnel.png) |
 
 ### Transitions
 
 | | |
 |---|---|
-| **Fade**<br>![Fade](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/01_fade.webp) | **Circle**<br>![Circle](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/02_circle.webp) |
-| **Zoom**<br>![Zoom](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/04_zoom.webp) | **Ink**<br>![Ink](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/05_ink.webp) |
-| **Slash**<br>![Slash](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/06_slash.webp) | **Whip**<br>![Whip](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/07_whip.webp) |
-| **Glitch**<br>![Glitch](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/08_glitch.webp) | **Hyperspace**<br>![Hyperspace](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/09_hyperspace.webp) |
-| **Burn**<br>![Burn](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/10_burn.webp) | **Freeze**<br>![Freeze](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/11_freeze.webp) |
-| **Dust**<br>![Dust](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/12_dust.webp) | |
+| **Fade** ![Fade](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/01_fade.webp) | **Circle** ![Circle](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/02_circle.webp) |
+| **Zoom** ![Zoom](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/04_zoom.webp) | **Ink** ![Ink](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/05_ink.webp) |
+| **Slash** ![Slash](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/06_slash.webp) | **Whip** ![Whip](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/07_whip.webp) |
+| **Glitch** ![Glitch](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/08_glitch.webp) | **Hyperspace** ![Hyperspace](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/09_hyperspace.webp) |
+| **Burn** ![Burn](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/10_burn.webp) | **Freeze** ![Freeze](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/11_freeze.webp) |
+| **Dust** ![Dust](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/12_dust.webp) | |
 
 ## Picker controls
 

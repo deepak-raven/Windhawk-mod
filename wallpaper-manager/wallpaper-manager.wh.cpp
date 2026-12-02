@@ -82,14 +82,12 @@ use **automatic AI subject cutouts** (or edit/upload your own), and play
 
 ### Transitions
 
-| | |
-|---|---|
-| **Fade** ![Fade](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/01_fade.webp) | **Circle** ![Circle](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/02_circle.webp) |
-| **Zoom** ![Zoom](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/04_zoom.webp) | **Ink** ![Ink](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/05_ink.webp) |
-| **Slash** ![Slash](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/06_slash.webp) | **Whip** ![Whip](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/07_whip.webp) |
-| **Glitch** ![Glitch](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/08_glitch.webp) | **Hyperspace** ![Hyperspace](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/09_hyperspace.webp) |
-| **Burn** ![Burn](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/10_burn.webp) | **Freeze** ![Freeze](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/11_freeze.webp) |
-| **Dust** ![Dust](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/12_dust.webp) | |
+| | | |
+|---|---|---|
+| **Fade** ![Fade](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/01_fade.webp) | **Circle** ![Circle](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/02_circle.webp) | **Zoom** ![Zoom](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/04_zoom.webp) |
+| **Ink** ![Ink](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/05_ink.webp) | **Slash** ![Slash](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/06_slash.webp) | **Whip** ![Whip](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/07_whip.webp) |
+| **Glitch** ![Glitch](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/08_glitch.webp) | **Hyperspace** ![Hyperspace](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/09_hyperspace.webp) | **Burn** ![Burn](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/10_burn.webp) |
+| **Freeze** ![Freeze](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/11_freeze.webp) | **Dust** ![Dust](https://raw.githubusercontent.com/deepak-raven/Windhawk-mod/main/wallpaper-manager/previews/transitions/12_dust.webp) | |
 
 ## Picker controls
 
@@ -430,7 +428,6 @@ constexpr UINT WM_APP_LIVE_WAKE = WM_APP + 9;
 // most; without a look, the transition's window goes after a moment.
 constexpr DWORD kWallpaperSampleMs = 25;
 constexpr double kWallpaperShownSeconds = 1.5;
-constexpr DWORD kWallpaperShownFallbackMs = 250;
 // How long the finished picture stays over the desktop while Windows brings
 // the new wallpaper in underneath (it is visible to recordings too).
 // Minimum time the finished picture stays over the desktop while Windows
@@ -4926,7 +4923,6 @@ constexpr float kWhipPull = 0.22f;    // pull back (share of camera distance)
 constexpr float kWhipGap = 0.10f;     // spread between strips (share of width)
 constexpr float kWhipStep = 0.055f;   // up / down stagger (share of height)
 constexpr float kWhipShade = 0.45f;   // darkness when a strip is edge-on
-constexpr double kWhipSpin = 3.14159265358979 * 2; // 360 degrees
 constexpr double kWhipSpinFrom = 0.17; // the spin's window (share of time)
 constexpr double kWhipSpinTo = 0.80;
 constexpr double kWhipSpinStagger = 0.0028; // delay between neighbours
@@ -5978,8 +5974,9 @@ struct BurnAnim {
           for (int i = 0; i < n && sparks.size() < 700; i++) {
             const uint32_t idx = order[bstart[P] + rng() % cnt];
             BurnSpark sp;
+            const uint32_t row = idx / (uint32_t)W;
             sp.x = (float)(idx % (uint32_t)W);
-            sp.y = (float)(idx / (uint32_t)W);
+            sp.y = (float)row;
             sp.vx = rnd(-70.0f, 70.0f) * sc;
             sp.vy = -rnd(50.0f, 260.0f) * sc;
             sp.life = rnd(0.45f, 1.1f);
@@ -6531,8 +6528,9 @@ struct FreezeAnim {
           for (int i = 0; i < n && sparks.size() < 500; i++) {
             const uint32_t idx = order[bstart[P] + rng() % cnt];
             IceSpark sp;
+            const uint32_t row = idx / (uint32_t)W;
             sp.x = (float)(idx % (uint32_t)W);
-            sp.y = (float)(idx / (uint32_t)W);
+            sp.y = (float)row;
             sp.vx = rnd(-25.0f, 25.0f) * sc;
             sp.vy = rnd(-20.0f, 40.0f) * sc;
             sp.life = rnd(0.5f, 1.2f);
@@ -6918,8 +6916,9 @@ struct DustAnim {
             }
             const uint32_t idx = order[k];
             DustParticle p{};
+            const uint32_t row = idx / (uint32_t)W;
             p.x = (float)(idx % (uint32_t)W);
-            p.y = (float)(idx / (uint32_t)W);
+            p.y = (float)row;
             const float speed = rnd(140.0f, 540.0f) * sc;
             p.vx = 0.949f * speed + rnd(-40.0f, 40.0f) * sc;
             p.vy = -0.314f * speed + rnd(-90.0f, 50.0f) * sc;
@@ -11973,7 +11972,8 @@ ComPtr<ID2D1Bitmap> HexBake(ID2D1RenderTarget *target, IWICImagingFactory *wic,
 // once, for when the grid opens).
 void HexReveal(bool center) {
   CarouselState &C = g_car;
-  const double col = (double)(C.target / std::max(1, C.hexPerCol));
+  const int colIdx = C.target / std::max(1, C.hexPerCol);
+  const double col = (double)colIdx;
   C.hexScrollTarget = std::clamp(col, 0.0, (double)std::max(0, C.hexCols - 1));
   if (center) {
     C.hexScroll = C.hexScrollTarget;
@@ -12249,7 +12249,6 @@ constexpr float kFishAspect = 1.6f; // tile width / height
 constexpr float kTunK = 0.55f;     // perspective: scale = 1 / (1 + k * depth)
 constexpr float kTunSpan = 1.3f;   // a frame's length along the wall (places)
 constexpr float kTunReach = 10.0f; // frames ahead that show
-constexpr int kTunSlices = 8;      // slices of a skewed frame
 
 float FishGauss(float d) {
   const float sigma = kFishRadius * 0.5f;
@@ -12428,8 +12427,9 @@ int FishAt(float x, float y) {
 void FishFocusGoal(double *gc, double *gr) {
   const CarouselState &C = g_car;
   const int cols = C.fishCols, rows = C.fishRows;
+  const int rowIdx = C.target / cols;
   *gc = C.target % cols;
-  *gr = C.target / cols;
+  *gr = (double)rowIdx;
   if (!C.fishMouse || C.fishMouseAt.x < 0 || (int)C.fishX.size() != cols ||
       (int)C.fishY.size() != rows) {
     return;
@@ -13995,8 +13995,9 @@ void CarSetMode(int mode) {
     C.fishScroll = C.fishScrollTarget = row;
     C.fishVel = 0;
     C.fishClock = 0;
+    const int frIdx = C.target / C.fishCols;
     C.fishFc = C.target % C.fishCols;
-    C.fishFr = C.target / C.fishCols;
+    C.fishFr = (double)frIdx;
     C.fishFcV = C.fishFrV = 0;
     C.fishMouse = C.fishDrag = C.fishDragMoved = false;
     C.fishMouseAt = {-1, -1};
@@ -15407,8 +15408,9 @@ void CarTick() {
       float &sh = C.hexShow[i];
       if (C.items[i].hexBmp) {
         // Ripple out from the middle: farther columns pop in later.
+        const int colIdx = i / perCol;
         const float delay =
-            std::min(0.8f, (float)(std::fabs(i / perCol - C.hexScroll) * 0.05) +
+            std::min(0.8f, (float)(std::fabs((double)colIdx - C.hexScroll) * 0.05) +
                                (i % perCol) * 0.03f);
         if (sh < 1.0f) {
           if (C.hexClock >= delay) {
@@ -15476,8 +15478,9 @@ void CarTick() {
          i++) {
       float &sh = C.fishShow[i];
       if (C.items[i].fishBmp) {
+        const int rowIdx = i / perRow;
         const float delay = std::min(
-            0.8f, (float)(std::fabs(i / perRow - C.fishScroll) * 0.06) +
+            0.8f, (float)(std::fabs((double)rowIdx - C.fishScroll) * 0.06) +
                       (i % perRow) * 0.03f);
         if (sh < 1.0f) {
           if (C.fishClock >= delay) {
